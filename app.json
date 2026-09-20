@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "US Market",
+    "slug": "us-market",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.usmarket.app",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.usmarket.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
